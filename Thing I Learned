@@ -1,0 +1,31 @@
+Things I Learned:
+
+1. git init
+   Used to start Git in a project folder.
+
+2. git status
+   Shows current changes and file status.
+
+3. git add .
+   Adds all files to staging area.
+
+4. git commit -m "message"
+   Saves changes with a message.
+
+5. git remote add origin <repo-link>
+   Connects local project to GitHub repository.
+
+6. git push
+   Uploads code from local system to GitHub.
+
+7. git pull
+   Downloads latest changes from GitHub.
+
+8. git branch
+   Used to create or check branches.
+
+9. git checkout
+   Used to switch between branches.
+
+10. git merge
+    Combines one branch into another.
